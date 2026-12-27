@@ -70,7 +70,7 @@ def page(path, title, desc, body, up="", image="og.png", here="", extra="", scri
 <footer><div class="wrap">
 <div><span class="logo">{LOGO}Bandstand</span>
 <p>Made by Galaxy Fit3 owners for Galaxy Fit3 owners. Not affiliated with Samsung. Every download comes from its author's own GitHub page, nothing is copied here.</p>
-<p>The store checks that a file is a complete .f3x for the right firmware. It does not review the code inside, and an app can do anything on your band. Install only what you trust.</p></div>
+<p>The store checks that a file is a complete .f3x for the right firmware and that the app's source code is public. It does not review the code inside, and an app can do anything on your band. Install only what you trust.</p></div>
 <ul><li><a href="{up or './'}">All apps</a></li><li><a href="{up}setup/">Set up your band</a></li><li><a href="{up}add/">Add an app</a></li></ul>
 <ul><li><a href="{GH}{REPO}">Bandstand on GitHub</a></li><li><a href="{GH}{REPO}/issues/new?template=problem.yml">Report a problem</a></li><li><a href="{TK}">fit3-toolkit by yksen</a></li></ul>
 </div></footer>

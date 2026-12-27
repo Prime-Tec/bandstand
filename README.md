@@ -23,7 +23,7 @@ Open **[Add an app](https://prime-tec.github.io/bandstand/add/)**, drop your `.f
 
 ## What is checked, and what is not
 
-The robot makes sure a file is a complete `.f3x` for firmware `R390XXU0AZA3`: header, sizes, checksum, name, icon. It does not review the code. Apps on the band run without a sandbox, so install only what you trust.
+The robot makes sure a file is a complete `.f3x` for firmware `R390XXU0AZA3`: header, sizes, checksum, name, icon. A new app also needs its source code public in the same repository, so anyone can look at it. The robot does not review the code. Apps on the band run without a sandbox, so install only what you trust.
 
 ## How it works
 

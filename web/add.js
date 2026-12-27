@@ -1,7 +1,7 @@
 // The "Add an app" page. Reads the .f3x in the browser, looks the repository up through GitHub's public API and opens a filled-in issue.
 {
   const $ = id => document.getElementById(id), REPO = 'Prime-Tec/bandstand';
-  const st = {file: null, info: null, repo: null, assets: [], pics: []};
+  const st = {file: null, info: null, repo: null, code: false, assets: [], pics: []};
   const say = (id, text, ok) => { const p = $(id); p.hidden = !text; p.textContent = text || ''; p.className = 'say2 ' + (ok === undefined ? '' : ok ? 'ok' : 'bad'); };
 
   const crcT = Array.from({length: 256}, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? n >>> 1 ^ 0xEDB88320 : n >>> 1; return n >>> 0; });
@@ -61,11 +61,13 @@
       const raw = p => `https://raw.githubusercontent.com/${st.repo}/${info.default_branch}/${p.split('/').map(encodeURIComponent).join('/')}`;
       const inRel = rels.filter(r => !r.draft).slice(0, 1).flatMap(r => r.assets.map(a => ({name: a.name, size: a.size, url: a.browser_download_url, where: 'release ' + r.tag_name})));
       const inTree = tree.tree.filter(t => t.type === 'blob').map(t => ({name: t.path.split('/').pop(), size: t.size, url: raw(t.path), where: t.path}));
+      st.code = inTree.some(t => /\.(c|cc|cpp|cxx|rs|zig|s|asm)$/i.test(t.name));            // the same rule as code() in tools/submission.py
       st.assets = [...inRel, ...inTree].filter(a => /\.f3x$/i.test(a.name));
       $('asset').replaceChildren(...st.assets.map(a => new Option(`${a.name} (${a.where})`, a.url))); $('assetrow').hidden = !st.assets.length; match();
       if (!$('tagline').value && info.description) $('tagline').value = info.description.slice(0, 110);
       pictures(inTree.filter(t => /\.(png|jpe?g|webp)$/i.test(t.name) && t.size > 1500 && t.size < 3e6 && !/icon|ic_launcher|banner|social|logo/i.test(t.where)).slice(0, 40));
       say('reposay', st.assets.length ? `Found ${st.assets.length === 1 ? st.assets[0].name : st.assets.length + ' .f3x files'} by ${info.owner.login}.` : 'There is no .f3x file in the newest release or in the repository. Add it there and press Find again.', !!st.assets.length);
+      if (st.assets.length && !st.code) say('reposay', 'The file is there, but the source code of the band app is not. Publish it in the same repository and press Find again.', false);
       if (!st.info && st.assets.length) say('filesay', 'Drop your file too and you see its icon here. You can also skip it, the robot checks the file on GitHub.');
     } catch (x) { say('reposay', x === 404 ? 'GitHub has no public repository there.' : x === 403 || x === 429 ? 'GitHub allows only a few look-ups an hour. Wait a little, or fill in the rest and add the link on the next page.' : 'GitHub did not answer. Check your connection and try again.', false); }
     $('find').disabled = false; draw();
@@ -89,12 +91,12 @@
     }
     const pics = [...st.pics, ...links()]; $('pp').src = pics[0] || '../blank.png';
     $('pn').textContent = $('name').value || 'Your app'; $('pt').textContent = $('tagline').value || 'One line about it'; $('pa').textContent = st.repo ? st.repo.split('/')[0] : 'you';
-    const have = {file: !!st.info, asset: !!$('asset').value, tagline: !!$('tagline').value.trim(), cat: !!cat(), pics: !!pics.length};
+    const have = {file: !!st.info, asset: !!$('asset').value, code: st.code, tagline: !!$('tagline').value.trim(), cat: !!cat(), pics: !!pics.length};
     for (const li of $('todo').children) li.className = have[li.dataset.k] ? 'ok' : '';
     if (!$('sendsay').hidden) remind(missing(have));
     return have;
   }
-  const missing = have => [!have.asset && 'the file\'s place on GitHub (paste the repository and press Find)', !$('name').value.trim() && 'a name', !have.tagline && 'one line about it', !have.cat && 'a category'].filter(Boolean);
+  const missing = have => [!have.asset && 'the file\'s place on GitHub (paste the repository and press Find)', have.asset && !have.code && 'the source code in the repository', !$('name').value.trim() && 'a name', !have.tagline && 'one line about it', !have.cat && 'a category'].filter(Boolean);
   const remind = miss => say('sendsay', miss.length ? 'Still missing: ' + miss.join(', ') + '.' : '', false);
   $('f').addEventListener('input', draw);
   $('f').onsubmit = ev => {

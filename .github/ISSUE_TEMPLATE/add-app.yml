@@ -17,7 +17,7 @@ body:
     id: file
     attributes:
       label: Link to the .f3x file
-      description: In a GitHub release (best, new versions are then found by themselves) or in the repository.
+      description: In a GitHub release (best, new versions are then found by themselves) or in the repository. The app's source code has to be public in the same repository.
       placeholder: https://github.com/you/your-app/releases/download/v1.0/YourApp.f3x
     validations:
       required: true

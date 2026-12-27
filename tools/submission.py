@@ -62,6 +62,15 @@ def source(url):
     raise ValueError("The link must lead to an .f3x in a GitHub release or in a GitHub repository.")
 
 
+def code(src):
+    """the published source of the band app: native code only, the Kotlin or Java of a phone app does not count. The likeliest files first"""
+    tree = refresh.api("repos/%s/git/trees/HEAD?recursive=1" % src["repo"])["tree"]
+    hits = [t for t in tree if t["type"] == "blob" and re.search(r"\.(c|cc|cpp|cxx|rs|zig|s|asm)$", t["path"], re.I)]
+    stem = lambda p: re.sub(r"[^a-z]", "", os.path.splitext(os.path.basename(p))[0].lower())
+    want, home = stem(src.get("path") or src["asset"]), os.path.dirname(src.get("path", ""))
+    return [t["path"] for t in sorted(hits, key=lambda t: (not (home and os.path.dirname(t["path"]) == home), stem(t["path"]) != want, -t.get("size", 0)))]
+
+
 def picture(url):
     im = Image.open(io.BytesIO(refresh.fetch(url, 4_000_000)))
     if im.format not in ("PNG", "JPEG", "WEBP", "GIF"):
@@ -111,6 +120,13 @@ def look(issue):
         bad.append("GitHub answers %d for the .f3x link. Is the repository public?" % x.code)
     except Exception as x:
         bad.append("The .f3x link: %s" % clean(str(x), 200))
+    if live:
+        try:
+            live["code"] = code(src)
+            if not live["code"]:
+                bad.append("Publish the source code of the band app in `%s` (its .c files, for example), so people can see what they install." % src["repo"])
+        except Exception as x:
+            bad.append("The source code could not be looked up: %s" % clean(str(x), 200))
     urls = list(dict.fromkeys(html.unescape(u) for u in re.findall(r"https://[^\s)\"'<>\]]+", f.get("pictures", ""))))[:4]
     for n, u in enumerate(urls, 1):
         try:
@@ -157,9 +173,10 @@ def main(mode, issue_file, out):
         text = "Almost there. Please change this and save, the check runs again by itself:\n\n" + "\n".join("- " + b.replace("@", "@\u200b") for b in bad)
     else:
         slug, old = place(app)
-        text = ("Everything checks out.\n\n| | |\n|---|---|\n| On the band | `%s` |\n| File | `%s`, %d bytes |\n| SHA-256 | `%s` |\n| Repository | `%s` |\n| Pictures | %d |\n| %s | `app/%s/` |\n\n"
+        found = ", ".join("`%s`" % re.sub(r"[`|\n]", "'", p) for p in live["code"][:3]) + (" and %d more" % (len(live["code"]) - 3) if len(live["code"]) > 3 else "")
+        text = ("Everything checks out.\n\n| | |\n|---|---|\n| On the band | `%s` |\n| File | `%s`, %d bytes |\n| SHA-256 | `%s` |\n| Repository | `%s` |\n| Source code | %s |\n| Pictures | %d |\n| %s | `app/%s/` |\n\n"
                 "A person has a look next, then the app goes live. The code inside the file is not reviewed.") % (
-            live["name"].replace("`", "'"), live["file"].replace("`", "'"), live["size"], live["sha256"], app["source"]["repo"], app["pictures"], "Updates the page" if old else "New page", slug)
+            live["name"].replace("`", "'"), live["file"].replace("`", "'"), live["size"], live["sha256"], app["source"]["repo"], found, app["pictures"], "Updates the page" if old else "New page", slug)
         if mode == "publish":
             d = os.path.join(ROOT, "apps", slug)
             os.makedirs(d, exist_ok=True)
