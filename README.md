@@ -6,6 +6,8 @@
 
 The Galaxy Fit3 has no app store. Since [yksen/fit3-toolkit](https://github.com/yksen/fit3-toolkit) gave it an app hub, people have made timers, maps, a book reader, an AI assistant and plenty of games, each in its own repository. Bandstand collects them: screenshots, a download from the author's own page, and a [guide for setting up the band](https://prime-tec.github.io/bandstand/setup/).
 
+[![All apps in the store](https://prime-tec.github.io/bandstand/apps.png)](https://prime-tec.github.io/bandstand/)
+
 ## Add your app
 
 Open **[Add an app](https://prime-tec.github.io/bandstand/add/)**, drop your `.f3x` and paste your repository. The page reads the name and the icon from the file, finds your release and your pictures, and opens a filled-in form here. A robot checks the file, a person approves it, and it goes live.

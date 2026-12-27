@@ -219,6 +219,23 @@ def picture(path, color, title, line, screens):
     im.save(path, optimize=True)
 
 
+def poster(path, apps, cols=8):
+    """every app on one picture, for posts and the README"""
+    tw, th, gap, k = 230, 276, 14, 2
+    rows = -(-len(apps) // cols)
+    im = Image.new("RGBA", (cols * (tw + gap) - gap, rows * (th + gap) - gap))
+    m = Image.new("L", (tw * k, th * k))
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, tw * k - 1, th * k - 1), 24 * k, fill=255)
+    m = m.resize((tw, th), Image.LANCZOS)
+    for n, a in enumerate(apps):
+        t = Image.new("RGB", (tw, th), a["color"])
+        w = 150
+        b, dx, dy = watch(os.path.join(ROOT, "apps", a["id"], "1.png"), w)
+        t.paste(b, ((tw - w) // 2 - dx, (th - w * 429 // 288) // 2 - dy), b)
+        im.paste(t, (n % cols * (tw + gap), n // cols * (th + gap)), m)
+    im.save(path, optimize=True)
+
+
 def main(out):
     apps = load()
     shutil.rmtree(out, ignore_errors=True)
@@ -228,6 +245,7 @@ def main(out):
     screen = lambda i, n=1: os.path.join(ROOT, "apps", i, "%d.png" % n)
     ids = [a["id"] for a in apps]
     picture(os.path.join(out, "og.png"), "#ff5f3c", "Apps for your Galaxy Fit3", f"{len(apps)} free apps and games, with a setup guide", [screen(i) for i, _ in HERO if i in ids][:3])
+    poster(os.path.join(out, "apps.png"), apps)
     for a in apps:
         d = os.path.join(out, "app", a["id"])
         shutil.copytree(os.path.join(ROOT, "apps", a["id"]), d, ignore=shutil.ignore_patterns("*.json"))
