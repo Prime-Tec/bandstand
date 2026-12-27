@@ -37,7 +37,7 @@
       st.info = parse(await file.arrayBuffer()); st.file = file.name;
       say('filesay', `${st.info.name}, ${Math.max(1, Math.round(st.info.size / 1000))} kB. Complete and built for the right firmware.`, true);
       $('pi').getContext('2d').putImageData(st.info.icon, 0, 0); $('pf').style.setProperty('--f', colour(st.info.icon.data));
-      if (!$('name').value) $('name').value = st.info.name;
+      if (!$('name').value || $('name').value === st.auto) $('name').value = st.auto = st.info.name;
       match();
     } catch (x) { st.info = null; say('filesay', typeof x === 'string' ? x : 'The file could not be read.', false); }
     draw();
@@ -91,14 +91,15 @@
     $('pn').textContent = $('name').value || 'Your app'; $('pt').textContent = $('tagline').value || 'One line about it'; $('pa').textContent = st.repo ? st.repo.split('/')[0] : 'you';
     const have = {file: !!st.info, asset: !!$('asset').value, tagline: !!$('tagline').value.trim(), cat: !!cat(), pics: !!pics.length};
     for (const li of $('todo').children) li.className = have[li.dataset.k] ? 'ok' : '';
+    if (!$('sendsay').hidden) remind(missing(have));
     return have;
   }
+  const missing = have => [!have.asset && 'the file\'s place on GitHub (paste the repository and press Find)', !$('name').value.trim() && 'a name', !have.tagline && 'one line about it', !have.cat && 'a category'].filter(Boolean);
+  const remind = miss => say('sendsay', miss.length ? 'Still missing: ' + miss.join(', ') + '.' : '', false);
   $('f').addEventListener('input', draw);
   $('f').onsubmit = ev => {
-    ev.preventDefault(); const have = draw();
-    const miss = [!have.asset && 'the file\'s place on GitHub (paste the repository and press Find)', !$('name').value.trim() && 'a name', !have.tagline && 'one line about it', !have.cat && 'a category'].filter(Boolean);
-    if (miss.length) return say('sendsay', 'Still missing: ' + miss.join(', ') + '.', false);
-    say('sendsay', '');
+    ev.preventDefault(); const miss = missing(draw());
+    remind(miss); if (miss.length) return;
     const q = new URLSearchParams({template: 'add-app.yml', title: 'New app: ' + $('name').value.trim(), name: $('name').value.trim(), file: $('asset').value, tagline: $('tagline').value.trim(),
       about: $('about').value.trim(), category: cat(), pictures: [...st.pics, ...links()].slice(0, 4).join('\n'), languages: $('langs').value.trim(), phone: $('phone').value.trim(), tested: $('tested').value});
     location.href = `https://github.com/${REPO}/issues/new?${q}`;

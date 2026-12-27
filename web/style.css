@@ -22,7 +22,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:.18em}img{
 .logo{display:flex;align-items:center;gap:10px;font:800 25px/1 Gabarito,sans-serif;text-decoration:none;margin-right:auto;letter-spacing:-.01em}
 .logo svg{width:22px;height:36px}
 .top nav{display:flex;align-items:center;gap:6px 24px}
-.top nav a{font-weight:600;text-decoration:none;padding:10px 0}.top nav a:hover,.top nav [aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+.top nav a{white-space:nowrap;font-weight:600;text-decoration:none;padding:10px 0}.top nav a:hover,.top nav [aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font:700 17px/1.2 Figtree,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
 .btn:hover{filter:brightness(1.25)}.top .btn,.hero .btn,.lead .btn{background:var(--on);color:#fff}
 .top nav .btn{min-height:44px;padding:0 20px;text-decoration:none}.btn.ghost{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
@@ -107,7 +107,7 @@ label{font-weight:600;display:grid;gap:7px}label span{font-weight:400;color:var(
 .picks button{position:relative;padding:0;border:0;aspect-ratio:256/402;border-radius:16px;overflow:hidden;background:#000;cursor:pointer;opacity:.62}
 .picks button img{width:100%;height:100%;object-fit:contain}.picks [aria-pressed=true]{opacity:1;box-shadow:0 0 0 4px var(--ink)}
 .picks i{position:absolute;right:6px;top:6px;width:26px;height:26px;border-radius:50%;background:#fff;color:#111;font:700 15px/26px Figtree;text-align:center}
-.seg{display:flex;flex-wrap:wrap;gap:8px}.seg label{position:relative;display:block}.seg input{position:absolute;opacity:0;width:100%;height:100%;min-height:0;cursor:pointer}
+.lab{margin:0 0 -11px;font-weight:600}.seg{display:flex;flex-wrap:wrap;gap:8px}.seg label{position:relative;display:block}.seg input{position:absolute;opacity:0;width:100%;height:100%;min-height:0;cursor:pointer}
 .seg b{display:block;padding:11px 20px;border-radius:99px;background:var(--panel);font-weight:600}.seg input:checked+b{background:var(--ink);color:var(--bg)}.seg input:focus-visible+b{outline:3px solid var(--ink);outline-offset:3px}
 .seen{position:sticky;top:28px}.seen .tile{max-width:300px}.seen h2{font-size:22px;margin-bottom:16px}.seen canvas{width:46px;height:46px}
 .todo{list-style:none;margin:22px 0 0;padding:0;font-size:16px;display:grid;gap:6px}.todo li::before{content:"○";margin-right:10px}.todo li.ok{color:var(--ok)}.todo li.ok::before{content:"●"}
@@ -120,11 +120,11 @@ footer .logo{margin:0}
 @media(max-width:820px){
   .hero .wrap,.lead .wrap,.cols,.form{grid-template-columns:minmax(0,1fr)}
   .hero .wrap{min-height:0}.hero .say{padding-block:28px 0}.rail{margin:30px -5vw 0 0;height:330px}.rail a:nth-child(n+4){display:none}
-  .rail .band{--w:27vw}.lead .say{padding-block:30px 6px}.lead .show{padding-block:10px 46px}
+  .rail .band{--w:27vw}.lead .say{padding-block:30px 6px}.lead .say:last-child{padding-bottom:38px}.lead .show{padding-block:10px 46px}
   .doc .two,.doc .steps,#install .steps,footer .wrap{grid-template-columns:minmax(0,1fr)}.seen{position:static;order:-1;display:none}.form{gap:0}
   .cols{padding-block:40px 56px}}
 @media(max-width:620px){
-  body{font-size:16px}.top .wrap{padding-block:12px;gap:0 16px}.top nav{gap:16px}.top nav .plain{display:none}.logo{font-size:22px}
+  body{font-size:16px}.top .wrap{padding-block:12px;gap:0 16px}.top nav{gap:14px}.top nav .plain{display:none}.logo{font-size:21px;gap:8px}.top nav .btn{padding:0 15px;font-size:16px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 14px;padding-top:24px}.field{border-radius:20px}
   .who{grid-template-columns:36px minmax(0,1fr);gap:0 9px;margin:12px 0 6px}.who img,.seen canvas{width:36px;height:36px}.who b{font-size:17px}.who small{font-size:14px}.tile p{font-size:15px}
   .bar{position:static}.bar input{max-width:none;flex-basis:100%}.chips{flex:1 1 100%;margin-inline:-18px;padding-inline:18px}.bar select{width:100%}

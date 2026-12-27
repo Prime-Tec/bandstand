@@ -16,7 +16,8 @@
 <label>Name<input id="name" maxlength="28" autocomplete="off"></label>
 <label>One line about it<span id="taghint">Say what it does for the person wearing it. Up to 110 characters.</span><input id="tagline" maxlength="110" autocomplete="off"></label>
 <label>A little more<span>What can it do? Does it need anything? Leave an empty line between paragraphs.</span><textarea id="about" rows="5" maxlength="900"></textarea></label>
-<div class="seg" role="radiogroup" aria-label="Category" id="cat"><label><input type="radio" name="cat" value="Games"><b>Games</b></label><label><input type="radio" name="cat" value="Everyday"><b>Everyday</b></label><label><input type="radio" name="cat" value="Maps"><b>Maps</b></label><label><input type="radio" name="cat" value="Tools"><b>Tools</b></label></div></fieldset>
+<p class="lab" id="catlab">Category</p>
+<div class="seg" role="radiogroup" aria-labelledby="catlab" id="cat"><label><input type="radio" name="cat" value="Games"><b>Games</b></label><label><input type="radio" name="cat" value="Everyday"><b>Everyday</b></label><label><input type="radio" name="cat" value="Maps"><b>Maps</b></label><label><input type="radio" name="cat" value="Tools"><b>Tools</b></label></div></fieldset>
 
 <fieldset><legend>Pictures of the screen</legend>
 <p style="margin:0" id="picsay">Find your repository above and its pictures show up here. Pick up to four, the first one becomes the cover. The band's screen is 256 by 402.</p>

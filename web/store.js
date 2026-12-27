@@ -22,7 +22,8 @@
     chips.forEach(b => b.onclick = () => pick(b.value));
     q.oninput = show;
     sort.onchange = () => { tiles.sort(by[sort.value]).forEach(t => grid.insertBefore(t, document.querySelector('.own'))); };
-    const c = chips.find(b => b.value && '#' + b.value.toLowerCase() === location.hash); if (c) pick(c.value);
+    const fromHash = () => { const c = chips.find(b => b.value && '#' + b.value.toLowerCase() === location.hash); if (c) pick(c.value); };
+    addEventListener('hashchange', fromHash); fromHash();
   }
   const big = document.querySelector('#big'), thumbs = $('.shots button');
   thumbs.forEach(b => b.onclick = () => { big.src = b.firstElementChild.src; big.alt = b.firstElementChild.alt; thumbs.forEach(x => x.setAttribute('aria-pressed', x === b)); });
