@@ -1,6 +1,6 @@
 {
  "ask-ai": {
-  "downloads": 19,
+  "downloads": 21,
   "file": "AskAI-1.6.f3x",
   "license": "Apache-2.0",
   "name": "Ask AI",
@@ -24,7 +24,7 @@
   "version": null
  },
  "checklist": {
-  "downloads": 15,
+  "downloads": 17,
   "file": "checklist.f3x",
   "license": "Apache-2.0",
   "name": "Checklist",
@@ -36,7 +36,7 @@
   "version": "v1.0.0"
  },
  "companion": {
-  "downloads": 2,
+  "downloads": 4,
   "file": "companion.f3x",
   "license": "Apache-2.0",
   "name": "Companion",
@@ -72,7 +72,7 @@
   "version": null
  },
  "fit3nav": {
-  "downloads": 33,
+  "downloads": 35,
   "file": "fit3nav.f3x",
   "license": null,
   "name": "Fit3Nav",
@@ -84,7 +84,7 @@
   "version": "v2.1.0"
  },
  "fitboy": {
-  "downloads": 48,
+  "downloads": 50,
   "file": "fitboy.f3x",
   "license": "MIT",
   "name": "FitBoy",
@@ -108,7 +108,7 @@
   "version": null
  },
  "fusao-2048": {
-  "downloads": 9,
+  "downloads": 10,
   "file": "2048.f3x",
   "license": "Apache-2.0",
   "name": "Fusao 2048",
@@ -120,7 +120,7 @@
   "version": "v1.0.0"
  },
  "inferno": {
-  "downloads": 12,
+  "downloads": 13,
   "file": "doom.f3x",
   "license": "Apache-2.0",
   "name": "Inferno",
@@ -144,7 +144,7 @@
   "version": null
  },
  "jogo-da-velha": {
-  "downloads": 6,
+  "downloads": 7,
   "file": "jogo_velha.f3x",
   "license": "Apache-2.0",
   "name": "Jogo da Velha",
@@ -156,7 +156,7 @@
   "version": "v1.0.0"
  },
  "katita": {
-  "downloads": 10,
+  "downloads": 11,
   "file": "katita.f3x",
   "license": "Apache-2.0",
   "name": "Katita",
@@ -168,7 +168,7 @@
   "version": "v1.0.0"
  },
  "lofi-pomodoro": {
-  "downloads": 17,
+  "downloads": 18,
   "file": "lofi-pomodoro.f3x",
   "license": "Apache-2.0",
   "name": "Lofi Pomodoro",
@@ -228,7 +228,7 @@
   "version": null
  },
  "reader": {
-  "downloads": 24,
+  "downloads": 26,
   "file": "Reader-1.1.2.f3x",
   "license": "Apache-2.0",
   "name": "Reader",
