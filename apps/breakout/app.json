@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "BREAKOUT/breakout.f3x"
   },
+  "build": "BREAKOUT/breakout.c",
   "category": "Games",
   "tagline": "Thirty bricks, three lives and a ball that speeds up with every wall.",
   "about": [

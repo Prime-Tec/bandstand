@@ -5,6 +5,7 @@ import json
 import os
 import shutil
 import sys
+from urllib.parse import quote
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -20,6 +21,8 @@ e = lambda s: html.escape(str(s), quote=True)
 
 LOGO = ('<svg viewBox="0 0 22 36" aria-hidden="true"><path d="M5 0h12v8H5zM5 28h12v8H5z" fill="currentColor" opacity=".55"/>'
         '<rect y="5" width="22" height="26" rx="6.5" fill="currentColor"/><rect x="3" y="8" width="16" height="20" rx="4" fill="#ffd34f"/></svg>')
+
+STAR = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>')
 
 
 def load():
@@ -62,14 +65,14 @@ def page(path, title, desc, body, up="", image="og.png", here="", extra="", scri
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="logo" href="{up or './'}">{LOGO}Bandstand</a>
-<nav>{nav("apps", "#apps", "Apps", "plain")}{nav("setup", "setup/", "Set up")}{nav("add", "add/", "Add an app", "btn")}</nav>
+<nav>{nav("apps", "#apps", "Apps", "plain")}{nav("setup", "setup/", "Set up")}<a class="btn ghost star" href="{GH}{REPO}">{STAR}<span>Star on GitHub</span></a>{nav("add", "add/", "Add<span>&nbsp;an app</span>", "btn")}</nav>
 </div></header>
 <main id="main">
 {body}
 </main>
 <footer><div class="wrap">
 <div><span class="logo">{LOGO}Bandstand</span>
-<p>Made by Galaxy Fit3 owners for Galaxy Fit3 owners. Not affiliated with Samsung. Every download comes from its author's own GitHub page, nothing is copied here.</p>
+<p>Made by Galaxy Fit3 owners for Galaxy Fit3 owners. Not affiliated with Samsung. Every download comes from its author's own GitHub page or is built from the author's code by the store's robot, the app's page says which.</p>
 <p>The store checks that a file is a complete .f3x for the right firmware and that the app's source code is public. It does not review the code inside, and an app can do anything on your band. Install only what you trust.</p></div>
 <ul><li><a href="{up or './'}">All apps</a></li><li><a href="{up}setup/">Set up your band</a></li><li><a href="{up}add/">Add an app</a></li></ul>
 <ul><li><a href="{GH}{REPO}">Bandstand on GitHub</a></li><li><a href="{GH}{REPO}/issues/new?template=problem.yml">Report a problem</a></li><li><a href="{TK}">fit3-toolkit by yksen</a></li></ul>
@@ -119,6 +122,7 @@ def front(apps):
 def app_page(a, apps):
     v, up = a["live"], "../../"
     src = GH + a["source"]["repo"] + ("/tree/HEAD/" + os.path.dirname(a["source"]["path"]) if a["source"]["type"] == "file" else "")
+    made = f'{GH}{a["source"]["repo"]}/blob/{v["built"]["commit"]}/{quote(a["build"])}' if v.get("built") and a.get("build") else ""
     kb = lambda n: "%d kB" % max(1, round(n / 1000))
     shots = "".join(f'<button type="button" aria-pressed="{str(n == 1).lower()}"><img src="{n}.png" width="256" height="402" alt="{e(a["name"])}, screen {n}"></button>' for n in range(1, a["pictures"] + 1))
     phone = a.get("phone_app")
@@ -130,7 +134,8 @@ def app_page(a, apps):
              ("Updated", e(v.get("updated", a["added"]))), ("Size", kb(v["size"])) if v.get("size") else None,
              ("Downloads", e(v["downloads"])) if v.get("downloads") else None, ("Languages", e(", ".join(a["languages"]))),
              ("Phone app", e(f'{phone["name"]}, {phone["os"]}')) if phone else ("Phone app", "Not needed"), ("Firmware", "R390XXU0AZA3 with the app hub"),
-             ("Licence", e(v["license"])) if v.get("license") else ("Licence", "Not stated by the author"), ("Source", f'<a href="{e(src)}">{e(a["source"]["repo"])}</a>')]
+             ("Licence", e(v["license"])) if v.get("license") else ("Licence", "Not stated by the author"), ("Source", f'<a href="{e(src)}">{e(a["source"]["repo"])}</a>'),
+             ("Built from", f'commit <a href="{e(made)}">{e(v["built"]["commit"][:7])}</a>') if made else None]
     facts = "".join(f"<dt>{k}</dt><dd>{d}</dd>" for k, d in filter(None, facts))
     near = sorted((x for x in apps if x["id"] != a["id"]), key=lambda x: (x["category"] != a["category"], x["author"] == a["author"]))
     by_pic = "Screens from the author's page." if a.get("pictures_by") == "author" else "Screens made by running this app in the fit3-toolkit emulator." if a.get("pictures_by") == "emulator" else "Screens sent in with the app."
@@ -138,7 +143,7 @@ def app_page(a, apps):
     second = f"<li><h3>Install the phone app</h3><p><b>{e(phone['name'])}</b> is on the same page as the band app ({e(phone['os'])}).</p></li>" if phone else ""
     body = f"""<section class="lead" style="--f:{e(a["color"])}"><div class="wrap">
 <div class="say"><img class="ic" src="icon.png" width="84" height="84" alt=""><h1>{e(a["name"])}</h1><p class="by">by <a href="{GH}{e(a["author"])}">{e(a["author"])}</a></p>
-<p class="tag">{e(a["tagline"])}</p><div class="acts">{get}</div>{"<small>The author's file could not be reached at the last check.</small>" if v.get("problem") else ""}</div>
+<p class="tag">{e(a["tagline"])}</p><div class="acts">{get}</div>{"<small>The author's file could not be reached at the last check.</small>" if v.get("problem") else f'<small><b>Built from source.</b> The store made this file from <a href="{e(made)}">{e(a["author"])}\'s code</a>.</small>' if made else ""}</div>
 <div class="show"><span class="band"><img id="big" src="1.png" width="256" height="402" alt="{e(a["name"])} on the band"></span></div>
 </div></section>
 <div class="wrap cols"><div class="stack">
@@ -267,7 +272,8 @@ def main(out):
         "".join(f"<url><loc>{BASE}{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n" for u, d in urls) + "</urlset>\n")
     keep = ("id", "name", "author", "category", "tagline", "languages", "phone_app", "source", "added")
     put("apps.json", json.dumps([{**{k: a.get(k) for k in keep}, "page": f"{BASE}app/{a['id']}/", "icon": f"{BASE}app/{a['id']}/icon.png",
-                                  **{k: a["live"].get(k) for k in ("url", "version", "updated", "size", "sha256", "downloads", "license")}} for a in apps], ensure_ascii=False, indent=1))
+                                  **{k: a["live"].get(k) for k in ("url", "version", "updated", "size", "sha256", "downloads", "license")},
+                                  "built_from": (a["live"].get("built") or {}).get("commit")} for a in apps], ensure_ascii=False, indent=1))
     print(len(apps), "apps ->", out)
 
 

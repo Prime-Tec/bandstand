@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "FILES/files.f3x"
   },
+  "build": "FILES/files.c",
   "category": "Tools",
   "tagline": "A file manager for the band's own storage.",
   "about": [

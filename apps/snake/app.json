@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "SNAKE/snake.f3x"
   },
+  "build": "SNAKE/snake.c",
   "category": "Games",
   "tagline": "The classic. Turn left, turn right, and mind your tail.",
   "about": [

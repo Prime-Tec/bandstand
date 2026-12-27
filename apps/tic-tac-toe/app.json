@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "TICTACTOE/kolko.f3x"
   },
+  "build": "TICTACTOE/kolko.c",
   "category": "Games",
   "tagline": "Noughts and crosses against the band or a friend.",
   "about": [

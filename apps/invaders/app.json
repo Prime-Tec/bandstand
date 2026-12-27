@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "INVADERS/invaders.f3x"
   },
+  "build": "INVADERS/invaders.c",
   "category": "Games",
   "tagline": "Forty invaders, three bunkers, one cannon.",
   "about": [

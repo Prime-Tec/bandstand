@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "FLAPPY/flappy.f3x"
   },
+  "build": "FLAPPY/flappy.c",
   "category": "Games",
   "tagline": "One tap, one flap. Get the bird through the pipes.",
   "about": [

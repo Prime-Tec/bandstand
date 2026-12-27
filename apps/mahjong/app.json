@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "MAHJONG/mahjong.f3x"
   },
+  "build": "MAHJONG/mahjong.c",
   "category": "Games",
   "tagline": "Mahjong solitaire with 44 tiles in two layers. Every deal can be solved.",
   "about": [

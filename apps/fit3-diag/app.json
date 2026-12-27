@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "DIAGNOSTIC/diag.f3x"
   },
+  "build": "DIAGNOSTIC/diag.c",
   "category": "Tools",
   "tagline": "Checks for app developers: memory, timers, touch events and every buzz pattern.",
   "about": [

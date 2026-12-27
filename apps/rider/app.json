@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "RIDER/rider.f3x"
   },
+  "build": "RIDER/rider.c",
   "category": "Games",
   "tagline": "A one-touch motorbike on endless hills. Hold in the air to backflip.",
   "about": [

@@ -1,0 +1,25 @@
+{
+  "name": "Coin Flip",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "COIN FLIP/coinflip.f3x"
+  },
+  "build": "COIN FLIP/coinflip.c",
+  "category": "Everyday",
+  "tagline": "Heads or tails? Tap the coin and let it decide.",
+  "about": [
+    "The coin jumps, spins and lands with a short buzz. It counts heads and tails, shows the last ten results and tells you when one side keeps winning.",
+    "Reset asks twice, so the count does not vanish by accident."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "Tested in the emulator only so far. The author has not tried it on a real band yet.",
+  "pictures": 3,
+  "pictures_by": "emulator",
+  "added": "2026-12-27",
+  "color": "#ffd34f"
+}

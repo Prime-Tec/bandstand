@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "MEMORY/memory.f3x"
   },
+  "build": "MEMORY/memory.c",
   "category": "Games",
   "tagline": "Find the pairs on three board sizes, in as few moves as you can.",
   "about": [

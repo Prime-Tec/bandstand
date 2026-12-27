@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "PAINT/paint.f3x"
   },
+  "build": "PAINT/paint.c",
   "category": "Games",
   "tagline": "Pixel art with your fingertip: seven colours and an eraser.",
   "about": [

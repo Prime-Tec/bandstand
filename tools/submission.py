@@ -148,6 +148,8 @@ def look(issue):
            "phone_app": {"name": phone.split(",")[0].strip(), "os": phone.partition(",")[2].strip() or "Android"} if phone else None,
            "tested": "The author tested it on a real band." if "real" in tested else "Tested in the emulator only so far." if "emulator" in tested else None,
            "pictures": len(pics), "pictures_by": "sent", "added": issue["created_at"][:10], "color": colour(icon), "issue": issue["number"]}
+    if src["type"] == "file" and live["code"][0].endswith(".c") and os.path.dirname(live["code"][0]) == os.path.dirname(src["path"]):
+        app["build"] = live["code"][0]                       # tools/compile.py tries it; if it does not build, the author's file stays
     return [], app, pics, icon, live
 
 

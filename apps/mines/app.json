@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "MINES/mines.f3x"
   },
+  "build": "MINES/mines.c",
   "category": "Games",
   "tagline": "Minesweeper on a 7 by 8 field with eight mines.",
   "about": [

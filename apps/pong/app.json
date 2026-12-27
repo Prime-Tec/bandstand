@@ -1,0 +1,25 @@
+{
+  "name": "Pong",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "PONG/pong.f3x"
+  },
+  "build": "PONG/pong.c",
+  "category": "Games",
+  "tagline": "You against the band. First to seven wins.",
+  "about": [
+    "Hold Left or Right to slide your paddle and tap the field to serve. Where the ball meets the paddle sets its angle, and every hit makes it a little faster.",
+    "The band misses now and then, so you can beat it. Your longest rally is kept."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "Tested in the emulator only so far. The author has not tried it on a real band yet.",
+  "pictures": 3,
+  "pictures_by": "emulator",
+  "added": "2026-12-27",
+  "color": "#ff6a4d"
+}

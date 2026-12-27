@@ -6,6 +6,7 @@
     "repo": "Mihot7/fit3-toolkit-games",
     "path": "TETRIS/tetris.f3x"
   },
+  "build": "TETRIS/tetris.c",
   "category": "Games",
   "tagline": "Falling blocks with a ghost piece, hard drops and a level every ten lines.",
   "about": [
