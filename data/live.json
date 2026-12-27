@@ -1,6 +1,6 @@
 {
  "ask-ai": {
-  "downloads": 21,
+  "downloads": 24,
   "file": "AskAI-1.6.f3x",
   "license": "Apache-2.0",
   "name": "Ask AI",
@@ -24,7 +24,7 @@
   "version": null
  },
  "checklist": {
-  "downloads": 17,
+  "downloads": 20,
   "file": "checklist.f3x",
   "license": "Apache-2.0",
   "name": "Checklist",
@@ -35,8 +35,20 @@
   "url": "https://github.com/Gustavoppw/fit3-app-hub/releases/download/v1.0.0/checklist.f3x",
   "version": "v1.0.0"
  },
+ "coin-flip": {
+  "downloads": null,
+  "file": "coinflip.f3x",
+  "license": null,
+  "name": "Coin",
+  "sha256": "22a6c5ecf9c4c0ad0483d119d68a5da06b248aef08f2586a4483ee48a2c73fe1",
+  "size": 4945,
+  "stars": 4,
+  "updated": "2026-12-27",
+  "url": "https://raw.githubusercontent.com/Mihot7/fit3-toolkit-games/main/COIN%20FLIP/coinflip.f3x",
+  "version": null
+ },
  "companion": {
-  "downloads": 4,
+  "downloads": 8,
   "file": "companion.f3x",
   "license": "Apache-2.0",
   "name": "Companion",
@@ -72,7 +84,7 @@
   "version": null
  },
  "fit3nav": {
-  "downloads": 35,
+  "downloads": 38,
   "file": "fit3nav.f3x",
   "license": null,
   "name": "Fit3Nav",
@@ -84,7 +96,7 @@
   "version": "v2.1.0"
  },
  "fitboy": {
-  "downloads": 50,
+  "downloads": 53,
   "file": "fitboy.f3x",
   "license": "MIT",
   "name": "FitBoy",
@@ -108,7 +120,7 @@
   "version": null
  },
  "fusao-2048": {
-  "downloads": 10,
+  "downloads": 13,
   "file": "2048.f3x",
   "license": "Apache-2.0",
   "name": "Fusao 2048",
@@ -120,7 +132,7 @@
   "version": "v1.0.0"
  },
  "inferno": {
-  "downloads": 13,
+  "downloads": 16,
   "file": "doom.f3x",
   "license": "Apache-2.0",
   "name": "Inferno",
@@ -144,7 +156,7 @@
   "version": null
  },
  "jogo-da-velha": {
-  "downloads": 7,
+  "downloads": 10,
   "file": "jogo_velha.f3x",
   "license": "Apache-2.0",
   "name": "Jogo da Velha",
@@ -156,7 +168,7 @@
   "version": "v1.0.0"
  },
  "katita": {
-  "downloads": 11,
+  "downloads": 14,
   "file": "katita.f3x",
   "license": "Apache-2.0",
   "name": "Katita",
@@ -168,7 +180,7 @@
   "version": "v1.0.0"
  },
  "lofi-pomodoro": {
-  "downloads": 18,
+  "downloads": 25,
   "file": "lofi-pomodoro.f3x",
   "license": "Apache-2.0",
   "name": "Lofi Pomodoro",
@@ -227,8 +239,20 @@
   "url": "https://raw.githubusercontent.com/Mihot7/fit3-toolkit-games/main/PAINT/paint.f3x",
   "version": null
  },
+ "pong": {
+  "downloads": null,
+  "file": "pong.f3x",
+  "license": null,
+  "name": "Pong",
+  "sha256": "4917985d62895497187d0a18e3d66a75a781b61c0af5b21ba2c53099980f4a14",
+  "size": 5670,
+  "stars": 4,
+  "updated": "2026-12-27",
+  "url": "https://raw.githubusercontent.com/Mihot7/fit3-toolkit-games/main/PONG/pong.f3x",
+  "version": null
+ },
  "reader": {
-  "downloads": 26,
+  "downloads": 30,
   "file": "Reader-1.1.2.f3x",
   "license": "Apache-2.0",
   "name": "Reader",
