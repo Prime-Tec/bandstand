@@ -1,0 +1,65 @@
+name: Add an app
+description: Put your .f3x app in the store, or send new text and pictures for one that is there.
+title: "New app: "
+labels: ["new app"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [Add an app page](https://prime-tec.github.io/bandstand/add/) fills this in for you. A robot checks everything about a minute after you press Create, and you can edit the text as often as you like.
+  - type: input
+    id: name
+    attributes:
+      label: App name
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Link to the .f3x file
+      description: In a GitHub release (best, new versions are then found by themselves) or in the repository.
+      placeholder: https://github.com/you/your-app/releases/download/v1.0/YourApp.f3x
+    validations:
+      required: true
+  - type: input
+    id: tagline
+    attributes:
+      label: One line about it
+      description: What it does for the person wearing it, up to 110 characters.
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: A little more
+      description: Leave an empty line between paragraphs.
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: Games, Everyday, Maps or Tools
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures of the screen
+      description: One to four, 256 by 402 or the same shape. Drop them here or paste links. The first one becomes the cover.
+    validations:
+      required: true
+  - type: input
+    id: languages
+    attributes:
+      label: Languages
+      placeholder: English, Portuguese
+  - type: input
+    id: phone
+    attributes:
+      label: Phone app
+      description: Its name and the Android version it needs. Leave empty if the band app works alone.
+      placeholder: My App, Android 10 or newer
+  - type: input
+    id: tested
+    attributes:
+      label: Tested on
+      placeholder: A real band, or the emulator only

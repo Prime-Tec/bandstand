@@ -1,0 +1,28 @@
+{
+  "name": "Fit3Nav",
+  "author": "hdung274520",
+  "source": {
+    "type": "release",
+    "repo": "hdung274520/fit3-nav",
+    "asset": "fit3nav.f3x"
+  },
+  "category": "Maps",
+  "tagline": "Google Maps directions as one big arrow, with the distance, the street and the arrival time.",
+  "about": [
+    "Start a route in Google Maps on the phone. The next turn shows up on the band as a large arrow whose frame changes colour as the turn gets closer, with a buzz.",
+    "The band app mixes English and Vietnamese. The author built and tuned it for a Galaxy A36 5G."
+  ],
+  "languages": [
+    "English",
+    "Vietnamese"
+  ],
+  "phone_app": {
+    "name": "Fit3Nav Bridge",
+    "os": "Android"
+  },
+  "tested": null,
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-12-14",
+  "color": "#ffc53d"
+}

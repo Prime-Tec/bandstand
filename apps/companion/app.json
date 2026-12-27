@@ -1,0 +1,28 @@
+{
+  "name": "Companion",
+  "author": "thekill022",
+  "source": {
+    "type": "release",
+    "repo": "thekill022/fit3-companion",
+    "asset": "companion.f3x"
+  },
+  "category": "Maps",
+  "tagline": "A route map that turns with you, with arrows and a buzz before every turn.",
+  "about": [
+    "The phone plans the route and the band draws it, so the phone can stay locked in your pocket. The map zooms in as a turn gets close and the band buzzes 150 m before it.",
+    "Share a place from Google Maps or search for it in the phone app. Routes and search use OpenStreetMap and need mobile data."
+  ],
+  "languages": [
+    "English",
+    "Indonesian"
+  ],
+  "phone_app": {
+    "name": "Fit3 Companion",
+    "os": "Android 8 or newer"
+  },
+  "tested": null,
+  "pictures": 4,
+  "pictures_by": "author",
+  "added": "2026-12-26",
+  "color": "#5cc8f2"
+}

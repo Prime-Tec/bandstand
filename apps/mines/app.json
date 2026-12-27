@@ -1,0 +1,23 @@
+{
+  "name": "Mines",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "MINES/mines.f3x"
+  },
+  "category": "Games",
+  "tagline": "Minesweeper on a 7 by 8 field with eight mines.",
+  "about": [
+    "Tap to dig, hold to flag. The first dig is always safe, and tapping a finished number opens everything around it. Your best time is saved."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-11-11",
+  "color": "#b7c1ff"
+}

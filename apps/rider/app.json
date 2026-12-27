@@ -1,0 +1,23 @@
+{
+  "name": "Rider",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "RIDER/rider.f3x"
+  },
+  "category": "Games",
+  "tagline": "A one-touch motorbike on endless hills. Hold in the air to backflip.",
+  "about": [
+    "Land on the wheels or crash. Every full flip is worth ten points and the bike keeps getting faster."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 2,
+  "pictures_by": "emulator",
+  "added": "2026-11-12",
+  "color": "#6fa8ff"
+}

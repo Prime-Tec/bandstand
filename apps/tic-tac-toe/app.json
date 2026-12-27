@@ -1,0 +1,23 @@
+{
+  "name": "Tic tac toe",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "TICTACTOE/kolko.f3x"
+  },
+  "category": "Games",
+  "tagline": "Noughts and crosses against the band or a friend.",
+  "about": [
+    "Easy makes mistakes, Hard never does, and there is a mode for two people. The score is saved."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-11-12",
+  "color": "#4fcdb0"
+}

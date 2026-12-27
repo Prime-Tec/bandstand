@@ -1,0 +1,23 @@
+{
+  "name": "Flappy",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "FLAPPY/flappy.f3x"
+  },
+  "category": "Games",
+  "tagline": "One tap, one flap. Get the bird through the pipes.",
+  "about": [
+    "The flap comes on touch-down, so it answers at once. The pipes get faster at 15 and 30 points."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 2,
+  "pictures_by": "emulator",
+  "added": "2026-11-11",
+  "color": "#7ed3e0"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Checklist",
+  "author": "Gustavoppw",
+  "source": {
+    "type": "release",
+    "repo": "Gustavoppw/fit3-app-hub",
+    "asset": "checklist.f3x"
+  },
+  "category": "Everyday",
+  "tagline": "Up to 30 items on six pages, ticked off from your wrist.",
+  "about": [
+    "A plain list with big rows. Tap an item to tick it, and the band remembers.",
+    "Items reach the band over Bluetooth and cannot be typed on it. The author's page has the details."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": null,
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-11-28",
+  "color": "#6fcf7c"
+}

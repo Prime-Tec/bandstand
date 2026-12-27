@@ -1,0 +1,82 @@
+name: New app
+# The issue text is from strangers. It reaches the scripts only as a JSON file, never as part of a command.
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions: {}
+jobs:
+  check:
+    if: >-
+      github.event.action != 'labeled' && github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'new app')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: check-${{ github.event.issue.number }}
+      cancel-in-progress: true
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install --quiet pillow==12.3.0
+      - name: Check and answer
+        run: |
+          if python tools/submission.py check "$GITHUB_EVENT_PATH" answer.md; then add="ready"; del="needs changes"; else add="needs changes"; del="ready"; fi
+          test -s answer.md
+          gh issue comment "$N" --body-file answer.md --edit-last --create-if-none
+          gh issue edit "$N" --add-label "$add" --remove-label "$del" --remove-label approved
+  publish:
+    if: >-
+      github.event.action == 'labeled' && github.event.label.name == 'approved' && github.event.issue.state == 'open'
+      && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: data
+    permissions:
+      contents: write
+      issues: write
+      actions: write
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install --quiet pillow==12.3.0
+      - name: The approved text must be the checked text
+        run: |
+          python - <<'EOF' > mark.txt
+          import hashlib, json, os
+          body = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))["issue"].get("body") or ""
+          print("<!-- bandstand %s -->" % hashlib.sha256(body.encode()).hexdigest()[:16], end="")
+          EOF
+          gh api "repos/$GH_REPO/issues/$N/comments?per_page=100" --jq '.[] | select(.user.login == "github-actions[bot]") | .body' > said.txt
+          if ! grep -qF "$(cat mark.txt)" said.txt; then
+            gh issue edit "$N" --remove-label approved
+            gh issue comment "$N" --body "The text changed after the last check. Please look again and approve once more."
+            exit 1
+          fi
+      - name: Write the entry
+        run: |
+          python tools/submission.py publish "$GITHUB_EVENT_PATH" answer.md || { gh issue edit "$N" --remove-label approved; gh issue comment "$N" --body-file answer.md; exit 1; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps data
+          git diff --cached --quiet || git commit -qm "App from issue #$N"
+          git pull -q --rebase && git push -q
+          gh workflow run pages.yml
+          gh issue comment "$N" --body-file answer.md
+          gh issue close "$N"

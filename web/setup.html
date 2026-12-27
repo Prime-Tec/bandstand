@@ -1,0 +1,47 @@
+<section class="lead"><div class="wrap"><div class="say"><h1>Set up your band</h1>
+<p class="tag">You flash the band once from an Android phone. After that every app installs in seconds, with no reset.</p>
+<div class="acts"><a class="btn" href="{TK}/releases/latest">Get Fit3 Toolkit for Android</a><a class="btn ghost" href="#install">I already have the hub</a></div></div>
+<div class="show"><span class="band"><img src="../hub.png" width="256" height="402" alt="The app hub on the band, a list of installed apps"></span></div></div></section>
+<div class="wrap doc">
+
+<section class="two">
+<div class="panel warn"><h2>Read this first</h2><ul>
+<li>This is unofficial. A bad flash can leave the band dead for good, and nobody can promise you a repair.</li>
+<li>The first flash needs a factory reset. Watch faces, settings and data on the band are erased.</li>
+<li>To let you install apps, the band accepts Bluetooth connections without pairing. Anyone in range who knows its address could reach its files.</li></ul></div>
+<div class="panel"><h2>What you need</h2><ul>
+<li>A Galaxy Fit3, model SM-R390, on firmware <b>R390XXU0AZA3</b> exactly.</li>
+<li>An Android phone. The band should be charged to at least 50%.</li>
+<li>About half an hour in which you do not need the band.</li>
+<li>Automatic updates for the band turned off in Galaxy Wearable. The newer firmware AZE2 does not work with the hub, and there is no supported way back from it.</li></ul></div>
+</section>
+
+<section id="flash"><h2>Put the hub on the band, once</h2><ol class="steps">
+<li><h3>Check the firmware</h3><p>On the band open <b>Settings</b>, <b>About band</b>, <b>Software information</b>. If the line does not say <code>R390XXU0AZA3</code>, stop here. Other versions are not supported, and forcing it can kill the band.</p></li>
+<li><h3>Install Fit3 Toolkit on the phone</h3><p>Download the APK from <a href="{TK}/releases/latest">yksen's releases page</a> and open its <b>Setup</b> tab. The app leads you through everything below.</p></li>
+<li><h3>Prepare the stock package</h3><p>The app asks for Samsung's original firmware file, <code>stock-aza3.bin</code>. Choose your own copy or use the app's Download button. Keep the file: flashing it again is your way back to stock.</p></li>
+<li><h3>Reset the band</h3><p>Factory reset it and leave it on the welcome screen. Before the first flash the band accepts a connection only there.</p></li>
+<li><h3>Connect</h3><p>Pair the band in Android's Bluetooth settings, not in Galaxy Wearable. Pick it in the app and tap <b>Test the connection</b>.</p></li>
+<li><h3>Choose the options</h3><p>The hub takes the place of one entry in the band's app list, World Clock by default. You can add a reply keyboard with your languages here. Leave the Bluetooth patches on, or you will not be able to install apps later.</p></li>
+<li><h3>Build and install</h3><p>The phone builds the package, uploads it and asks you to type <code>FLASH</code>. Then leave the band alone for several minutes. It restarts more than once.</p></li>
+<li><h3>Pair it again and open the hub</h3><p>Set the band up in Galaxy Wearable as usual. If you cannot see the hub in the app list, turn on World Clock for the band in Galaxy Wearable. <b>Open the hub once</b> before the first install, because that creates the folder for apps.</p></li>
+</ol></section>
+
+<section id="install"><h2>Install an app, any time</h2><ol class="steps">
+<li><h3>Download it</h3><p>Open an app here on your phone and tap <b>Download for the band</b>. You get one small .f3x file.</p></li>
+<li><h3>Send it to the band</h3><p>In Fit3 Toolkit open the <b>Apps</b> tab, tap <b>Choose a .f3x file</b> and pick it. The transfer takes seconds.</p></li>
+<li><h3>Open the hub</h3><p>The app is in the list. There is room for 16. Hold a row to move the app or remove it, and install a newer file with the same name to update it.</p></li>
+</ol></section>
+
+<section><h2>When something goes wrong</h2>
+<details><summary>Installing stops with "open error:-2"</summary><p>The hub has never been opened on the band. Open it once and try again.</p></details>
+<details><summary>The hub is not in the app list</summary><p>It replaced World Clock, and the band shows that entry only while World Clock is turned on in Galaxy Wearable. You can also pick another entry in the Options step and flash again.</p></details>
+<details><summary>The phone or computer cannot connect</summary><p>The band serves one connection at a time. Close Galaxy Wearable and other apps that talk to the band. From a computer, also turn off Bluetooth on the phone. After an interrupted transfer, restart the band.</p></details>
+<details><summary>Music controls or notifications stopped after flashing</summary><p>One owner fixed this without flashing again: factory reset the band and pair it in Galaxy Wearable, then wait for the long first sync to finish. The hub stays, installed apps have to be installed again.</p></details>
+<details><summary>The band shows the wrong time</summary><p>Another owner cleared the storage of Galaxy Wearable and Galaxy Fit3 Plugin on the phone and connected the band again.</p></details>
+<details><summary>An app does not open and the band buzzes</summary><p>The file is damaged or made for another firmware. Remove the app in the hub, download it again and install it.</p></details>
+<details><summary>I want Samsung's firmware back</summary><p>Flash <code>stock-aza3.bin</code> from the toolkit's Debug tab the same way. It removes the hub and closes the Bluetooth access.</p></details>
+<details><summary>I prefer a computer</summary><p>Everything the phone app does is also a command in Python, for Linux and Windows. The <a href="{TK}/blob/master/docs/howto.md">toolkit's guide</a> has the commands.</p></details>
+</section>
+<p class="quiet">This page follows the <a href="{TK}/blob/master/docs/howto.md">fit3-toolkit guide</a> by yksen, who made all of this possible. If the two disagree, trust the toolkit.</p>
+</div>

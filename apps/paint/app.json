@@ -1,0 +1,23 @@
+{
+  "name": "Paint",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "PAINT/paint.f3x"
+  },
+  "category": "Games",
+  "tagline": "Pixel art with your fingertip: seven colours and an eraser.",
+  "about": [
+    "The canvas is 14 by 16 fat pixels with two brush sizes. Your drawing is saved by itself."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-11-12",
+  "color": "#ff8fb0"
+}

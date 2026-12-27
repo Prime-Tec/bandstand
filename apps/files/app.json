@@ -1,0 +1,23 @@
+{
+  "name": "Files",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "FILES/files.f3x"
+  },
+  "category": "Tools",
+  "tagline": "A file manager for the band's own storage.",
+  "about": [
+    "Browse folders, see sizes and peek at the first bytes of a file. Only files under /user can be deleted, and it asks twice."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-11-12",
+  "color": "#ffd98a"
+}

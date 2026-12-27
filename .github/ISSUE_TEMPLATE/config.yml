@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Add an app (the easy way)
+    url: https://prime-tec.github.io/bandstand/add/
+    about: Drop your .f3x, paste your repository, and this form fills itself in.
+  - name: Help with flashing or the hub
+    url: https://github.com/yksen/fit3-toolkit
+    about: The hub and the phone app are yksen's fit3-toolkit.

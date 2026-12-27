@@ -1,0 +1,23 @@
+{
+  "name": "Jogo da Velha",
+  "author": "pedrohdvdv",
+  "source": {
+    "type": "release",
+    "repo": "pedrohdvdv/galaxy-fit3-apps",
+    "asset": "jogo_velha.f3x"
+  },
+  "category": "Games",
+  "tagline": "Tic-tac-toe for two people on one band, or against three levels of computer.",
+  "about": [
+    "The hard level looks ahead at every reply, so a draw is a good result. Each mode keeps its own score."
+  ],
+  "languages": [
+    "Portuguese"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on a real band.",
+  "pictures": 2,
+  "pictures_by": "emulator",
+  "added": "2026-12-14",
+  "color": "#5fe0c2"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Katita",
+  "author": "pedrohdvdv",
+  "source": {
+    "type": "release",
+    "repo": "pedrohdvdv/galaxy-fit3-apps",
+    "asset": "katita.f3x"
+  },
+  "category": "Games",
+  "tagline": "A cowboy cockatiel to feed, wash, dress up and play with.",
+  "about": [
+    "A pixel-art pet that lives on a ranch on your wrist. Keep Katita fed, clean, rested and happy, and buy hats and scarves in the shop.",
+    "Three mini-games: catch the corn, a flight over the desert and a memory game. Progress is saved with a backup."
+  ],
+  "languages": [
+    "Portuguese"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on a real band.",
+  "pictures": 3,
+  "pictures_by": "emulator",
+  "added": "2026-12-14",
+  "color": "#f2b26b"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Mahjong",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "MAHJONG/mahjong.f3x"
+  },
+  "category": "Games",
+  "tagline": "Mahjong solitaire with 44 tiles in two layers. Every deal can be solved.",
+  "about": [
+    "Match two free tiles with the same sign. Hint shows a pair, and when no moves are left the rest is shuffled for you."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-11-12",
+  "color": "#f3e2b8"
+}

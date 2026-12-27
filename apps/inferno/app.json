@@ -1,0 +1,24 @@
+{
+  "name": "Inferno",
+  "author": "pedrohdvdv",
+  "source": {
+    "type": "release",
+    "repo": "pedrohdvdv/galaxy-fit3-apps",
+    "asset": "doom.f3x"
+  },
+  "category": "Games",
+  "tagline": "A tiny first-person shooter that began with the question: does it run DOOM?",
+  "about": [
+    "Explore an abandoned workshop, find the yellow key and reach the green portal. There is a secret room, too.",
+    "One level, with its own code, map and art. It is inspired by DOOM and is not a port of it."
+  ],
+  "languages": [
+    "Portuguese"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on a real band.",
+  "pictures": 3,
+  "pictures_by": "emulator",
+  "added": "2026-12-14",
+  "color": "#ff6a4d"
+}

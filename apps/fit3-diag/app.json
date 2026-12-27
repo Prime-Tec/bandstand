@@ -1,0 +1,23 @@
+{
+  "name": "Fit3 Diag",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "DIAGNOSTIC/diag.f3x"
+  },
+  "category": "Tools",
+  "tagline": "Checks for app developers: memory, timers, touch events and every buzz pattern.",
+  "about": [
+    "Everything runs and shows on the band, no computer needed. It is handy when an app behaves differently on your band than in the emulator."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 2,
+  "pictures_by": "emulator",
+  "added": "2026-11-13",
+  "color": "#ffbe85"
+}

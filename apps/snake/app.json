@@ -1,0 +1,23 @@
+{
+  "name": "Snake",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "SNAKE/snake.f3x"
+  },
+  "category": "Games",
+  "tagline": "The classic. Turn left, turn right, and mind your tail.",
+  "about": [
+    "Two large buttons steer, so a swipe never closes the game by accident. It gets faster with every apple."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-11-11",
+  "color": "#9be07a"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Lofi Pomodoro",
+  "author": "Prime-Tec",
+  "source": {
+    "type": "release",
+    "repo": "Prime-Tec/fit3-lofi-pomodoro",
+    "asset": "*.f3x"
+  },
+  "category": "Everyday",
+  "tagline": "A focus timer in a rainy night room. It pauses your phone's music while you work and plays it on breaks.",
+  "about": [
+    "Focus, short break, long break. City lights in the window switch on one by one as the session goes, and rain falls behind the desk.",
+    "The timer keeps running when you close the app or the screen goes dark. The band buzzes three times a few seconds before a break, so you can reach for your headphones.",
+    "Session lengths and the number of rounds are yours to set, and finished sessions are counted every day."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "Tested on a real band. A long session with Spotify still needs more testing.",
+  "pictures": 4,
+  "pictures_by": "emulator",
+  "added": "2026-12-15",
+  "color": "#a78bff"
+}

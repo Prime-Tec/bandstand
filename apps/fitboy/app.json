@@ -1,0 +1,27 @@
+{
+  "name": "FitBoy",
+  "author": "skylght",
+  "source": {
+    "type": "release",
+    "repo": "skylght/fitboy",
+    "asset": "fitboy.f3x"
+  },
+  "category": "Games",
+  "tagline": "A Game Boy and Game Boy Color emulator with a joystick, save states and fast forward.",
+  "about": [
+    "Send your own .gb and .gbc games, up to 2 MB each, from the Android app and pick them from the library on the band.",
+    "Play with an on-screen joystick or gamepad. Tap the picture for colours, fast forward and one save state per game. No games are included."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": {
+    "name": "FitBoy Transfer",
+    "os": "Android"
+  },
+  "tested": null,
+  "pictures": 2,
+  "pictures_by": "emulator",
+  "added": "2026-12-13",
+  "color": "#b5dc6e"
+}

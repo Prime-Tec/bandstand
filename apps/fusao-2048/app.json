@@ -1,0 +1,23 @@
+{
+  "name": "Fusão 2048",
+  "author": "pedrohdvdv",
+  "source": {
+    "type": "release",
+    "repo": "pedrohdvdv/galaxy-fit3-apps",
+    "asset": "2048.f3x"
+  },
+  "category": "Games",
+  "tagline": "The sliding number puzzle. Join equal tiles until you reach 2048.",
+  "about": [
+    "Swipe on the board to move every tile at once. The board and your best score are saved when you leave."
+  ],
+  "languages": [
+    "Portuguese"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on a real band.",
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-12-14",
+  "color": "#8fd9ff"
+}

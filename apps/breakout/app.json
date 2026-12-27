@@ -1,0 +1,23 @@
+{
+  "name": "Breakout",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "BREAKOUT/breakout.f3x"
+  },
+  "category": "Games",
+  "tagline": "Thirty bricks, three lives and a ball that speeds up with every wall.",
+  "about": [
+    "Where the ball meets the paddle decides the angle. Clear a wall and a faster one follows."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 2,
+  "pictures_by": "emulator",
+  "added": "2026-11-11",
+  "color": "#ffa35c"
+}

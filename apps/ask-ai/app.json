@@ -1,0 +1,28 @@
+{
+  "name": "Ask AI",
+  "author": "z4hida1i",
+  "source": {
+    "type": "release",
+    "repo": "z4hida1i/fit3-ask-ai",
+    "asset": "AskAI-*.f3x"
+  },
+  "category": "Everyday",
+  "tagline": "Type, swipe or handwrite a question on the band and read the answer there.",
+  "about": [
+    "Your phone asks the AI in the background and can stay in your pocket. It works with free OpenRouter models or your own Gemini key.",
+    "The keyboard has swipe typing, suggestions and auto-correct, and it can learn your handwriting. Up to eight ready questions are one tap away.",
+    "The last 20 answers stay on the band."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": {
+    "name": "Ask AI",
+    "os": "Android 10 or newer"
+  },
+  "tested": "The author tested it on a real band.",
+  "pictures": 4,
+  "pictures_by": "author",
+  "added": "2026-12-20",
+  "color": "#7f8cff"
+}

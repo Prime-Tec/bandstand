@@ -1,0 +1,28 @@
+{
+  "name": "Reader",
+  "author": "z4hida1i",
+  "source": {
+    "type": "release",
+    "repo": "z4hida1i/fit3-reader",
+    "asset": "Reader-*.f3x"
+  },
+  "category": "Everyday",
+  "tagline": "PDFs, books, documents and pictures on your wrist, readable without the phone.",
+  "about": [
+    "Share a file from any Android app and the phone turns it into pages for the band. PDF, EPUB, DOCX, TXT, web pages, scans and photos all work, up to 500 pages.",
+    "Every document opens where you stopped. Double tap zooms, a long press switches between dark and light pages.",
+    "The phone draws the letters, so any language your phone can show works on the band too."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": {
+    "name": "Fit3 Reader",
+    "os": "Android 10 or newer"
+  },
+  "tested": "The author tested it on a real band.",
+  "pictures": 4,
+  "pictures_by": "author",
+  "added": "2026-12-20",
+  "color": "#2fbfa5"
+}

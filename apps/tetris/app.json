@@ -1,0 +1,23 @@
+{
+  "name": "Tetris",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "TETRIS/tetris.f3x"
+  },
+  "category": "Games",
+  "tagline": "Falling blocks with a ghost piece, hard drops and a level every ten lines.",
+  "about": [
+    "Buttons under the board move, turn and drop the piece. Hold the board itself for a soft drop. The best score is saved."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 1,
+  "pictures_by": "emulator",
+  "added": "2026-11-13",
+  "color": "#ffd34f"
+}

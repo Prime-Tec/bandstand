@@ -1,0 +1,23 @@
+{
+  "name": "Memory",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "MEMORY/memory.f3x"
+  },
+  "category": "Games",
+  "tagline": "Find the pairs on three board sizes, in as few moves as you can.",
+  "about": [
+    "Choose 4 by 3, 4 by 4 or 4 by 5 cards. The best result for each board is saved."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 2,
+  "pictures_by": "emulator",
+  "added": "2026-11-12",
+  "color": "#ffb347"
+}

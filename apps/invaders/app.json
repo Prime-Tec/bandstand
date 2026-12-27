@@ -1,0 +1,23 @@
+{
+  "name": "Invaders",
+  "author": "Mihot7",
+  "source": {
+    "type": "file",
+    "repo": "Mihot7/fit3-toolkit-games",
+    "path": "INVADERS/invaders.f3x"
+  },
+  "category": "Games",
+  "tagline": "Forty invaders, three bunkers, one cannon.",
+  "about": [
+    "Hold the buttons to move and fire. The formation speeds up as it shrinks, later waves shoot more, and a mystery ship crosses the top now and then."
+  ],
+  "languages": [
+    "English"
+  ],
+  "phone_app": null,
+  "tested": "The author tested it on two real bands.",
+  "pictures": 2,
+  "pictures_by": "emulator",
+  "added": "2026-11-13",
+  "color": "#ff9ecb"
+}
