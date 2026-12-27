@@ -4,7 +4,7 @@
   "source": {
     "type": "release",
     "repo": "Prime-Tec/fit3-lofi-pomodoro",
-    "asset": "*.f3x"
+    "asset": "lofi-pomodoro.f3x"
   },
   "category": "Everyday",
   "tagline": "A focus timer in a rainy night room. It pauses your phone's music while you work and plays it on breaks.",
@@ -17,9 +17,10 @@
     "English"
   ],
   "phone_app": null,
-  "tested": "Tested on a real band. A long session with Spotify still needs more testing.",
-  "pictures": 4,
-  "pictures_by": "emulator",
+  "tested": "The author tested it on a real band.",
+  "pictures": 3,
+  "pictures_by": "sent",
   "added": "2026-12-15",
-  "color": "#a78bff"
+  "color": "#a78bff",
+  "issue": 1
 }
