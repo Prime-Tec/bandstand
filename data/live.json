@@ -1,4 +1,16 @@
 {
+ "advanced-calculator": {
+  "downloads": 0,
+  "file": "advanced-calculator.f3x",
+  "license": "Apache-2.0",
+  "name": "Advanced Calculator",
+  "sha256": "2605071607e314f18eda342e932235021965c2affcea514e888c1277c42c32cb",
+  "size": 28128,
+  "stars": 0,
+  "updated": "2026-12-27",
+  "url": "https://github.com/Prime-Tec/fit3-calculator/releases/download/v1.0/advanced-calculator.f3x",
+  "version": "v1.0"
+ },
  "ask-ai": {
   "downloads": 24,
   "file": "AskAI-1.6.f3x",

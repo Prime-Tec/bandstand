@@ -1,0 +1,27 @@
+{
+  "name": "Advanced Calculator",
+  "author": "Prime-Tec",
+  "source": {
+    "type": "release",
+    "repo": "Prime-Tec/fit3-calculator",
+    "asset": "*.f3x"
+  },
+  "category": "Everyday",
+  "tagline": "Works like Google's calculator on your phone: the whole sum in one line, the answer as you type.",
+  "about": [
+    "If you know Google's calculator, you know this one. The whole sum stays in one line and signs go anywhere, so −7×−3 works as written. Press equals and go on counting from the answer.",
+    "A long sum gets smaller letters and then scrolls under your finger. Tap the line to put the cursor on a typo. Pull down from the answer to see the history.",
+    "The fx key opens sin, cos, tan, logarithms, powers, roots, factorials and π, with inverse functions, degrees and radians.",
+    "No buzz on key presses, and the screen stays on while you count. An independent app, not made by Google."
+  ],
+  "languages": [
+    "English",
+    "Russian"
+  ],
+  "phone_app": null,
+  "tested": "Tested on a real band.",
+  "pictures": 4,
+  "pictures_by": "emulator",
+  "added": "2026-12-27",
+  "color": "#e0b8dc"
+}
