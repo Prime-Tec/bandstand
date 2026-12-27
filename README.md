@@ -31,6 +31,7 @@ The robot makes sure a file is a complete `.f3x` for firmware `R390XXU0AZA3`: he
 | `data/live.json` | version, size, checksum and downloads, updated every day by `tools/refresh.py` |
 | `tools/build.py` | makes the site, `python tools/build.py` (needs Pillow) |
 | `tools/submission.py` | checks an "Add an app" issue and writes the entry |
+| `tools/band_render.py` | the 3D model behind the picture of the band, `web/band.webp` (needs Blender) |
 | `web/` | styles, scripts, the setup guide and the add page (the `.txt` there is an IndexNow key, it is meant to be public) |
 
 Everything runs on GitHub: Pages for the site, Actions for the robot, issues for the requests.
