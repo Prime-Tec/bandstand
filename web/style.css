@@ -86,11 +86,11 @@ code{font:500 .88em/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
 .more{padding-block:8px 84px}.more .grid{padding-block:26px 0}
 
 .steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:34px}
-.steps>li{counter-increment:s;display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 20px}
-.steps>li>*{grid-column:2}.steps>li::before{grid-area:1/1/span 4/2;content:counter(s);font:800 26px/52px Gabarito,sans-serif;width:52px;height:52px;border-radius:50%;text-align:center;background:var(--tomato);color:var(--on)}
+.steps>li{counter-increment:s;display:grid;grid-template-columns:56px minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 20px}
+.steps>li>*{grid-column:2}.steps>li::before{grid-area:1/1/3/2;content:counter(s);font:800 26px/52px Gabarito,sans-serif;width:52px;height:52px;border-radius:50%;text-align:center;background:var(--tomato);color:var(--on)}
 .steps h3{margin:12px 0 8px}.steps p{margin-bottom:.7em}
 .doc{padding-block:56px 84px;display:grid;gap:64px}.doc h2{margin-bottom:22px}
-.doc .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}.doc .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.doc .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}#install .steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px}.doc .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .doc ul{padding-left:1.1em;margin:0}.doc li+li{margin-top:.55em}.steps li+li{margin:0}
 .warn{background:light-dark(#ffe3dc,#4a1d12)}
 details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font:700 20px/1.3 Gabarito,sans-serif;padding:18px 0}details p{padding-bottom:6px}
@@ -121,7 +121,7 @@ footer .logo{margin:0}
   .hero .wrap,.lead .wrap,.cols,.form{grid-template-columns:minmax(0,1fr)}
   .hero .wrap{min-height:0}.hero .say{padding-block:28px 0}.rail{margin:30px -5vw 0 0;height:330px}.rail a:nth-child(n+4){display:none}
   .rail .band{--w:27vw}.lead .say{padding-block:30px 6px}.lead .show{padding-block:10px 46px}
-  .doc .two,.doc .steps,footer .wrap{grid-template-columns:minmax(0,1fr)}.seen{position:static;order:-1;display:none}.form{gap:0}
+  .doc .two,.doc .steps,#install .steps,footer .wrap{grid-template-columns:minmax(0,1fr)}.seen{position:static;order:-1;display:none}.form{gap:0}
   .cols{padding-block:40px 56px}}
 @media(max-width:620px){
   body{font-size:16px}.top .wrap{padding-block:12px;gap:0 16px}.top nav{gap:16px}.top nav .plain{display:none}.logo{font-size:22px}
