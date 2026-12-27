@@ -83,14 +83,14 @@ def tile(a, up=""):
     text = " ".join([a["name"], a["author"], a["tagline"], a["category"], *a["about"], *a["languages"]])
     return (f'<a class="tile" href="{up}app/{a["id"]}/" data-name="{e(a["name"])}" data-cat="{a["category"]}" data-date="{a["date"]}" '
             f'data-down="{a["live"].get("downloads") or 0}" data-text="{e(text)}">'
-            f'<span class="field" style="--f:{e(a["color"])}"><span class="band"><img src="{up}app/{a["id"]}/1.png" width="256" height="402" loading="lazy" alt=""></span></span>'
+            f'<span class="field" style="--f:{e(a["color"])}"><span class="band"><i></i><img src="{up}app/{a["id"]}/1.png" width="256" height="402" loading="lazy" alt=""></span></span>'
             f'<span class="who"><img src="{up}app/{a["id"]}/icon.png" width="46" height="46" alt="" loading="lazy"><span><b>{e(a["name"])}</b><small>{e(a["author"])}</small></span></span>'
             f'<p>{e(a["tagline"])}</p></a>')
 
 
 def front(apps):
     by = {a["id"]: a for a in apps}
-    rail = "".join(f'<a href="app/{i}/" style="--drop:{d}px" aria-label="{e(by[i]["name"])}"><span class="band"><img src="app/{i}/1.png" width="256" height="402" alt=""></span></a>'
+    rail = "".join(f'<a href="app/{i}/" style="--drop:{d}px" aria-label="{e(by[i]["name"])}"><span class="band"><i></i><img src="app/{i}/1.png" width="256" height="402" alt=""></span></a>'
                    for i, d in HERO if i in by)
     chips = "".join('<button type="button" value="%s" aria-pressed="%s">%s</button>' % (c, str(not c).lower(), c or "All") for c in [""] + [c for c in CATS if any(a["category"] == c for a in apps)])
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Apps for the Samsung Galaxy Fit3",
@@ -107,7 +107,7 @@ def front(apps):
 <select id="sort" aria-label="Order"><option value="new">Newest first</option><option value="name">By name</option><option value="down">Most downloaded</option></select>
 </div></div>
 <div class="wrap"><div class="grid" id="apps">{"".join(tile(a) for a in apps)}
-<a class="tile own" style="background:none;color:inherit" href="add/"><span class="field" style="--f:var(--panel)"><span class="band" style="background:none;box-shadow:inset 0 0 0 3px var(--soft);display:grid;place-items:center;font:800 64px/1 Gabarito,sans-serif">+</span></span>
+<a class="tile own" style="background:none;color:inherit" href="add/"><span class="field" style="--f:var(--panel)"><span class="band empty"><i></i><b>+</b></span></span>
 <span class="who" style="grid-template-columns:1fr"><span><b>Your app here</b><small>Two minutes, no code to write</small></span></span><p>Drop the file, paste your repository, press send.</p></a></div>
 <p class="none" hidden>Nothing here by that name. Try a shorter word, or <a href="add/">add the app yourself</a>.</p></div>"""
     return page("", "Bandstand: apps and games for the Samsung Galaxy Fit3",
@@ -138,7 +138,7 @@ def app_page(a, apps):
     body = f"""<section class="lead" style="--f:{e(a["color"])}"><div class="wrap">
 <div class="say"><img class="ic" src="icon.png" width="84" height="84" alt=""><h1>{e(a["name"])}</h1><p class="by">by <a href="{GH}{e(a["author"])}">{e(a["author"])}</a></p>
 <p class="tag">{e(a["tagline"])}</p><div class="acts">{get}</div>{"<small>The author's file could not be reached at the last check.</small>" if v.get("problem") else ""}</div>
-<div class="show"><span class="band"><img id="big" src="1.png" width="256" height="402" alt="{e(a["name"])} on the band"></span></div>
+<div class="show"><span class="band"><i></i><img id="big" src="1.png" width="256" height="402" alt="{e(a["name"])} on the band"></span></div>
 </div></section>
 <div class="wrap cols"><div class="stack">
 <section><h2>What it does</h2>{"".join(f"<p>{e(p)}</p>" for p in a["about"])}{f'<p class="quiet">{e(a["tested"])}</p>' if a.get("tested") else '<p class="quiet">The author does not say whether it was tested on a real band.</p>'}</section>
@@ -156,6 +156,24 @@ def app_page(a, apps):
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": f"{BASE}app/{a['id']}/og.png", "url": f"{BASE}app/{a['id']}/"}
     return page(f"app/{a['id']}/", f"{a['name']} for the Samsung Galaxy Fit3", f"{a['tagline']} {WHAT[a['category']]} for the Galaxy Fit3 (SM-R390) by {a['author']}, free to download.", body, up=up, color=a["color"],
                 image=f"app/{a['id']}/og.png", extra='<script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c"))
+
+
+def watch(file, w):
+    """the same watch as in style.css, for the cards: case, bezel, button and long straps. Returns the picture and where the case starts"""
+    k, h, long = 3, round(w * 429 / 288), 640
+    W, H, pad = w * k, h * k, round(w * .03) * k
+    im = Image.new("RGBA", (W + 2 * pad, H + 2 * long * k))
+    d, x, y = ImageDraw.Draw(im), pad, long * k
+    d.rectangle((x + W * .115, 0, x + W * .885, im.height), fill="#2b2d31")
+    d.rectangle((x + W * .115, y - 12 * k, x + W * .885, y + H + 12 * k), fill="#17181a")
+    d.rounded_rectangle((x + W * .9, y + H * .415, x + W * 1.024, y + H * .62), W * .025, fill="#50535b")
+    d.rounded_rectangle((x, y, x + W, y + H), W * .165, fill="#5b5e67")
+    d.rounded_rectangle((x + W * .016, y + W * .016, x + W * .984, y + H - W * .016), W * .15, fill="#050506")
+    scr = Image.open(file).convert("RGB").resize((round(W * .774), round(H * .816)), Image.LANCZOS)
+    m = Image.new("L", scr.size)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, scr.width - 1, scr.height - 1), scr.width * .09, fill=255)
+    im.paste(scr, (round(x + W * .113), round(y + H * .092)), m)
+    return im.resize((im.width // k, im.height // k), Image.LANCZOS), pad // k, long
 
 
 def picture(path, color, title, line, screens):
@@ -178,18 +196,11 @@ def picture(path, color, title, line, screens):
                 rows.append(w)
         return rows
     n = len(screens)
-    w = 232 if n > 1 else 270
-    x0 = 1200 - n * (w + 26) - 30 if n > 1 else 820
+    w = 226 if n > 1 else 288
+    x0 = 1200 - n * (w + 22) - 26 if n > 1 else 810
     for k, s in enumerate(screens):
-        x, y, h = x0 + k * (w + 26), [70, 190, 110][k % 3] if n > 1 else 100, round(w * 424 / 276)
-        d.rectangle((x + w * .12, -10, x + w * .88, y + 40), fill="#292321")
-        d.rectangle((x + w * .12, y + h - 40, x + w * .88, 640), fill="#292321")
-        d.rounded_rectangle((x, y, x + w, y + h), round(w * .235), fill="#0b0909", outline="#5a5350", width=3)
-        p = round(w * .038)
-        scr = Image.open(s).convert("RGB").resize((w - 2 * p, h - 2 * p), Image.LANCZOS)
-        m = Image.new("L", (scr.width * 4, scr.height * 4))
-        ImageDraw.Draw(m).rounded_rectangle((0, 0, m.width, m.height), round(w * .2) * 4, fill=255)
-        im.paste(scr, (x + p, y + p), m.resize(scr.size, Image.LANCZOS))
+        w_, dx, dy = watch(s, w)
+        im.paste(w_, (x0 + k * (w + 22) - dx, ([56, 188, 104][k % 3] if n > 1 else 100) - dy), w_)
     room = x0 - 64 - 50
     size = 104
     while True:
