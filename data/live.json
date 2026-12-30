@@ -1,6 +1,6 @@
 {
  "advanced-calculator": {
-  "downloads": 7,
+  "downloads": 11,
   "file": "advanced-calculator.f3x",
   "license": "Apache-2.0",
   "name": "Calculator",
@@ -12,7 +12,7 @@
   "version": "v1.0.1"
  },
  "ask-ai": {
-  "downloads": 30,
+  "downloads": 33,
   "file": "AskAI-1.6.f3x",
   "license": "Apache-2.0",
   "name": "Ask AI",
@@ -34,7 +34,7 @@
    "size": 5404,
    "updated": "2026-11-11"
   },
-  "downloads": 2,
+  "downloads": 4,
   "file": "breakout-4afc421.f3x",
   "license": "Apache-2.0",
   "name": "Breakout",
@@ -47,7 +47,7 @@
   "version": null
  },
  "checklist": {
-  "downloads": 25,
+  "downloads": 26,
   "file": "checklist.f3x",
   "license": "Apache-2.0",
   "name": "Checklist",
@@ -69,7 +69,7 @@
    "size": 4945,
    "updated": "2026-12-27"
   },
-  "downloads": 7,
+  "downloads": 8,
   "file": "coin-flip-bd32581.f3x",
   "license": "Apache-2.0",
   "name": "Coin",
@@ -82,7 +82,7 @@
   "version": null
  },
  "companion": {
-  "downloads": 12,
+  "downloads": 15,
   "file": "companion.f3x",
   "license": "Apache-2.0",
   "name": "Companion",
@@ -104,7 +104,7 @@
    "size": 5816,
    "updated": "2026-11-12"
   },
-  "downloads": 3,
+  "downloads": 4,
   "file": "files-d5a9f41.f3x",
   "license": "Apache-2.0",
   "name": "Files",
@@ -140,7 +140,7 @@
   "version": null
  },
  "fit3nav": {
-  "downloads": 40,
+  "downloads": 45,
   "file": "fit3nav.f3x",
   "license": null,
   "name": "Fit3Nav",
@@ -152,7 +152,7 @@
   "version": "v2.1.0"
  },
  "fitboy": {
-  "downloads": 69,
+  "downloads": 78,
   "file": "fitboy.f3x",
   "license": "MIT",
   "name": "FitBoy",
@@ -187,7 +187,7 @@
   "version": null
  },
  "fusao-2048": {
-  "downloads": 19,
+  "downloads": 20,
   "file": "2048.f3x",
   "license": "Apache-2.0",
   "name": "Fusao 2048",
@@ -199,7 +199,7 @@
   "version": "v1.0.0"
  },
  "inferno": {
-  "downloads": 19,
+  "downloads": 20,
   "file": "doom.f3x",
   "license": "Apache-2.0",
   "name": "Inferno",
@@ -246,7 +246,7 @@
   "version": "v1.0.0"
  },
  "katita": {
-  "downloads": 16,
+  "downloads": 18,
   "file": "katita.f3x",
   "license": "Apache-2.0",
   "name": "Katita",
@@ -258,7 +258,7 @@
   "version": "v1.0.0"
  },
  "lofi-pomodoro": {
-  "downloads": 27,
+  "downloads": 28,
   "file": "lofi-pomodoro.f3x",
   "license": "Apache-2.0",
   "name": "Lofi Pomodoro",
@@ -349,7 +349,7 @@
    "size": 4414,
    "updated": "2026-11-12"
   },
-  "downloads": 2,
+  "downloads": 3,
   "file": "paint-6c42934.f3x",
   "license": "Apache-2.0",
   "name": "Paint",
@@ -385,7 +385,7 @@
   "version": null
  },
  "reader": {
-  "downloads": 34,
+  "downloads": 35,
   "file": "Reader-1.1.2.f3x",
   "license": "Apache-2.0",
   "name": "Reader",
@@ -430,7 +430,7 @@
    "size": 4748,
    "updated": "2026-11-11"
   },
-  "downloads": 3,
+  "downloads": 4,
   "file": "snake-cb1245c.f3x",
   "license": "Apache-2.0",
   "name": "Snake",
