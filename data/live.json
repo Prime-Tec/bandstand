@@ -1,6 +1,6 @@
 {
  "advanced-calculator": {
-  "downloads": 11,
+  "downloads": 15,
   "file": "advanced-calculator.f3x",
   "license": "Apache-2.0",
   "name": "Calculator",
@@ -12,7 +12,7 @@
   "version": "v1.0.1"
  },
  "ask-ai": {
-  "downloads": 33,
+  "downloads": 36,
   "file": "AskAI-1.6.f3x",
   "license": "Apache-2.0",
   "name": "Ask AI",
@@ -69,7 +69,7 @@
    "size": 4945,
    "updated": "2026-12-27"
   },
-  "downloads": 8,
+  "downloads": 10,
   "file": "coin-flip-bd32581.f3x",
   "license": "Apache-2.0",
   "name": "Coin",
@@ -82,7 +82,7 @@
   "version": null
  },
  "companion": {
-  "downloads": 15,
+  "downloads": 16,
   "file": "companion.f3x",
   "license": "Apache-2.0",
   "name": "Companion",
@@ -104,7 +104,7 @@
    "size": 5816,
    "updated": "2026-11-12"
   },
-  "downloads": 4,
+  "downloads": 6,
   "file": "files-d5a9f41.f3x",
   "license": "Apache-2.0",
   "name": "Files",
@@ -140,19 +140,19 @@
   "version": null
  },
  "fit3nav": {
-  "downloads": 45,
+  "downloads": 54,
   "file": "fit3nav.f3x",
   "license": null,
   "name": "Fit3Nav",
-  "sha256": "d39bb743cc2f3b8ebbdedbdba12427574d13806c75ca6f9fc4b860c21f66e001",
-  "size": 30817,
+  "sha256": "64b4ca2d2740add649e4fde46592a2620809c5160245127752c3d5cdeb127561",
+  "size": 32022,
   "stars": 0,
-  "updated": "2026-12-14",
-  "url": "https://github.com/hdung274520/fit3-nav/releases/download/v2.1.0/fit3nav.f3x",
-  "version": "v2.1.0"
+  "updated": "2026-12-30",
+  "url": "https://github.com/hdung274520/fit3-nav/releases/download/v2.4.0/fit3nav.f3x",
+  "version": "v2.4.0"
  },
  "fitboy": {
-  "downloads": 78,
+  "downloads": 84,
   "file": "fitboy.f3x",
   "license": "MIT",
   "name": "FitBoy",
@@ -187,7 +187,7 @@
   "version": null
  },
  "fusao-2048": {
-  "downloads": 20,
+  "downloads": 27,
   "file": "2048.f3x",
   "license": "Apache-2.0",
   "name": "Fusao 2048",
@@ -199,7 +199,7 @@
   "version": "v1.0.0"
  },
  "inferno": {
-  "downloads": 20,
+  "downloads": 21,
   "file": "doom.f3x",
   "license": "Apache-2.0",
   "name": "Inferno",
@@ -234,7 +234,7 @@
   "version": null
  },
  "jogo-da-velha": {
-  "downloads": 13,
+  "downloads": 14,
   "file": "jogo_velha.f3x",
   "license": "Apache-2.0",
   "name": "Jogo da Velha",
@@ -246,7 +246,7 @@
   "version": "v1.0.0"
  },
  "katita": {
-  "downloads": 18,
+  "downloads": 19,
   "file": "katita.f3x",
   "license": "Apache-2.0",
   "name": "Katita",
@@ -258,7 +258,7 @@
   "version": "v1.0.0"
  },
  "lofi-pomodoro": {
-  "downloads": 28,
+  "downloads": 31,
   "file": "lofi-pomodoro.f3x",
   "license": "Apache-2.0",
   "name": "Lofi Pomodoro",
@@ -385,7 +385,7 @@
   "version": null
  },
  "reader": {
-  "downloads": 35,
+  "downloads": 38,
   "file": "Reader-1.1.2.f3x",
   "license": "Apache-2.0",
   "name": "Reader",
