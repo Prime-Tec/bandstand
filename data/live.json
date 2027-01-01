@@ -1,6 +1,6 @@
 {
  "advanced-calculator": {
-  "downloads": 15,
+  "downloads": 18,
   "file": "advanced-calculator.f3x",
   "license": "Apache-2.0",
   "name": "Calculator",
@@ -12,7 +12,7 @@
   "version": "v1.0.1"
  },
  "ask-ai": {
-  "downloads": 36,
+  "downloads": 37,
   "file": "AskAI-1.6.f3x",
   "license": "Apache-2.0",
   "name": "Ask AI",
@@ -82,7 +82,7 @@
   "version": null
  },
  "companion": {
-  "downloads": 16,
+  "downloads": 17,
   "file": "companion.f3x",
   "license": "Apache-2.0",
   "name": "Companion",
@@ -140,7 +140,7 @@
   "version": null
  },
  "fit3nav": {
-  "downloads": 54,
+  "downloads": 58,
   "file": "fit3nav.f3x",
   "license": null,
   "name": "Fit3Nav",
@@ -152,7 +152,7 @@
   "version": "v2.4.0"
  },
  "fitboy": {
-  "downloads": 84,
+  "downloads": 87,
   "file": "fitboy.f3x",
   "license": "MIT",
   "name": "FitBoy",
@@ -199,7 +199,7 @@
   "version": "v1.0.0"
  },
  "inferno": {
-  "downloads": 21,
+  "downloads": 23,
   "file": "doom.f3x",
   "license": "Apache-2.0",
   "name": "Inferno",
@@ -234,7 +234,7 @@
   "version": null
  },
  "jogo-da-velha": {
-  "downloads": 14,
+  "downloads": 15,
   "file": "jogo_velha.f3x",
   "license": "Apache-2.0",
   "name": "Jogo da Velha",
@@ -258,7 +258,7 @@
   "version": "v1.0.0"
  },
  "lofi-pomodoro": {
-  "downloads": 31,
+  "downloads": 32,
   "file": "lofi-pomodoro.f3x",
   "license": "Apache-2.0",
   "name": "Lofi Pomodoro",
@@ -303,7 +303,7 @@
    "size": 4500,
    "updated": "2026-11-12"
   },
-  "downloads": 2,
+  "downloads": 3,
   "file": "memory-6c42934.f3x",
   "license": "Apache-2.0",
   "name": "Memory",
