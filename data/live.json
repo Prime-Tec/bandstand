@@ -1,6 +1,6 @@
 {
  "advanced-calculator": {
-  "downloads": 18,
+  "downloads": 20,
   "file": "advanced-calculator.f3x",
   "license": "Apache-2.0",
   "name": "Calculator",
@@ -12,7 +12,7 @@
   "version": "v1.0.1"
  },
  "ask-ai": {
-  "downloads": 37,
+  "downloads": 41,
   "file": "AskAI-1.6.f3x",
   "license": "Apache-2.0",
   "name": "Ask AI",
@@ -34,7 +34,7 @@
    "size": 5404,
    "updated": "2026-11-11"
   },
-  "downloads": 4,
+  "downloads": 5,
   "file": "breakout-4afc421.f3x",
   "license": "Apache-2.0",
   "name": "Breakout",
@@ -47,7 +47,7 @@
   "version": null
  },
  "checklist": {
-  "downloads": 26,
+  "downloads": 27,
   "file": "checklist.f3x",
   "license": "Apache-2.0",
   "name": "Checklist",
@@ -69,7 +69,7 @@
    "size": 4945,
    "updated": "2026-12-27"
   },
-  "downloads": 10,
+  "downloads": 12,
   "file": "coin-flip-bd32581.f3x",
   "license": "Apache-2.0",
   "name": "Coin",
@@ -82,7 +82,7 @@
   "version": null
  },
  "companion": {
-  "downloads": 17,
+  "downloads": 20,
   "file": "companion.f3x",
   "license": "Apache-2.0",
   "name": "Companion",
@@ -104,7 +104,7 @@
    "size": 5816,
    "updated": "2026-11-12"
   },
-  "downloads": 6,
+  "downloads": 8,
   "file": "files-d5a9f41.f3x",
   "license": "Apache-2.0",
   "name": "Files",
@@ -127,7 +127,7 @@
    "size": 9237,
    "updated": "2026-11-13"
   },
-  "downloads": 2,
+  "downloads": 3,
   "file": "fit3-diag-fc8c6fa.f3x",
   "license": "Apache-2.0",
   "name": "Fit3 Diag",
@@ -140,7 +140,7 @@
   "version": null
  },
  "fit3nav": {
-  "downloads": 58,
+  "downloads": 59,
   "file": "fit3nav.f3x",
   "license": null,
   "name": "Fit3Nav",
@@ -152,7 +152,7 @@
   "version": "v2.4.0"
  },
  "fitboy": {
-  "downloads": 87,
+  "downloads": 95,
   "file": "fitboy.f3x",
   "license": "MIT",
   "name": "FitBoy",
@@ -174,7 +174,7 @@
    "size": 4871,
    "updated": "2026-11-11"
   },
-  "downloads": 2,
+  "downloads": 4,
   "file": "flappy-7169988.f3x",
   "license": "Apache-2.0",
   "name": "Flappy",
@@ -187,7 +187,7 @@
   "version": null
  },
  "fusao-2048": {
-  "downloads": 27,
+  "downloads": 30,
   "file": "2048.f3x",
   "license": "Apache-2.0",
   "name": "Fusao 2048",
@@ -199,7 +199,7 @@
   "version": "v1.0.0"
  },
  "inferno": {
-  "downloads": 23,
+  "downloads": 24,
   "file": "doom.f3x",
   "license": "Apache-2.0",
   "name": "Inferno",
@@ -221,7 +221,7 @@
    "size": 6967,
    "updated": "2026-11-13"
   },
-  "downloads": 3,
+  "downloads": 4,
   "file": "invaders-fc8c6fa.f3x",
   "license": "Apache-2.0",
   "name": "Invaders",
@@ -234,7 +234,7 @@
   "version": null
  },
  "jogo-da-velha": {
-  "downloads": 15,
+  "downloads": 16,
   "file": "jogo_velha.f3x",
   "license": "Apache-2.0",
   "name": "Jogo da Velha",
@@ -246,7 +246,7 @@
   "version": "v1.0.0"
  },
  "katita": {
-  "downloads": 19,
+  "downloads": 20,
   "file": "katita.f3x",
   "license": "Apache-2.0",
   "name": "Katita",
@@ -258,7 +258,7 @@
   "version": "v1.0.0"
  },
  "lofi-pomodoro": {
-  "downloads": 32,
+  "downloads": 33,
   "file": "lofi-pomodoro.f3x",
   "license": "Apache-2.0",
   "name": "Lofi Pomodoro",
@@ -280,7 +280,7 @@
    "size": 4496,
    "updated": "2026-11-12"
   },
-  "downloads": 2,
+  "downloads": 3,
   "file": "mahjong-6c42934.f3x",
   "license": "Apache-2.0",
   "name": "Mahjong",
@@ -303,7 +303,7 @@
    "size": 4500,
    "updated": "2026-11-12"
   },
-  "downloads": 3,
+  "downloads": 4,
   "file": "memory-6c42934.f3x",
   "license": "Apache-2.0",
   "name": "Memory",
@@ -326,7 +326,7 @@
    "size": 5220,
    "updated": "2026-11-11"
   },
-  "downloads": 3,
+  "downloads": 4,
   "file": "mines-e4f4682.f3x",
   "license": "Apache-2.0",
   "name": "Mines",
@@ -349,7 +349,7 @@
    "size": 4414,
    "updated": "2026-11-12"
   },
-  "downloads": 3,
+  "downloads": 4,
   "file": "paint-6c42934.f3x",
   "license": "Apache-2.0",
   "name": "Paint",
@@ -372,7 +372,7 @@
    "size": 5670,
    "updated": "2026-12-27"
   },
-  "downloads": 4,
+  "downloads": 6,
   "file": "pong-bd32581.f3x",
   "license": "Apache-2.0",
   "name": "Pong",
@@ -385,7 +385,7 @@
   "version": null
  },
  "reader": {
-  "downloads": 38,
+  "downloads": 39,
   "file": "Reader-1.1.2.f3x",
   "license": "Apache-2.0",
   "name": "Reader",
@@ -407,7 +407,7 @@
    "size": 6291,
    "updated": "2026-11-12"
   },
-  "downloads": 2,
+  "downloads": 3,
   "file": "rider-d5a9f41.f3x",
   "license": "Apache-2.0",
   "name": "Rider",
@@ -430,7 +430,7 @@
    "size": 4748,
    "updated": "2026-11-11"
   },
-  "downloads": 4,
+  "downloads": 6,
   "file": "snake-cb1245c.f3x",
   "license": "Apache-2.0",
   "name": "Snake",
@@ -453,7 +453,7 @@
    "size": 6633,
    "updated": "2026-11-13"
   },
-  "downloads": 3,
+  "downloads": 4,
   "file": "tetris-fc8c6fa.f3x",
   "license": "Apache-2.0",
   "name": "Tetris",
@@ -476,7 +476,7 @@
    "size": 4811,
    "updated": "2026-11-12"
   },
-  "downloads": 2,
+  "downloads": 3,
   "file": "tic-tac-toe-6c42934.f3x",
   "license": "Apache-2.0",
   "name": "Tic tac toe",
